@@ -21,7 +21,7 @@ changed because of it.
 
 ```mermaid
 flowchart LR
-    A["Large searches<br/>14,000+ versions"] --> B["Corrected for the<br/>number of tests<br/>15,660 hypotheses"]
+    A["Large searches"] --> B["Corrected for the<br/>number of tests"]
     B --> C["Plan and pass rule<br/>fixed before results"]
     C --> D["Second implementation<br/>finds look-ahead"]
     D --> E["Random prices and<br/>random walk as controls"]
@@ -29,4 +29,4 @@ flowchart LR
     F --> G["The whole search is<br/>repeated on noise"]
 ```
 
-Every step was added because something had gone wrong without it.
+Most of these steps were added after something had gone wrong without them.

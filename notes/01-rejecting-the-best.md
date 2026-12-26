@@ -16,7 +16,7 @@ The random levels produced a best score as good as the real one in **48%** of th
 **Decision.** All tuned versions rejected. The two original versions stay frozen and unproven: each gets one
 final test on a market I have not used, and no more tuning.
 
-**The same pattern in a larger group.** In an earlier study I evaluated 7,776 market-entry settings. The best 1% had an average t score of 2.5 in the
+**The same pattern in another study.** Earlier, I evaluated 7,776 market-entry settings. The best 1% had an average t score of 2.5 in the
 first period. One period later the same settings had 0.0.
 
 ![The best 1% of a search falls back to zero one period later](../images/search.png)

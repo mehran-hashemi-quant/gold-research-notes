@@ -18,7 +18,7 @@ I hid broker replies on purpose during a simulated run of seven years.
 | Automated checks of order state, storage, matching, database, log and alerts | 160 of 160 pass |
 
 **Try the idea yourself.** [lost-reply-lab](https://github.com/mehran-hashemi-quant/lost-reply-lab) is a small public version, written from scratch: a fake broker with six kinds of
-faults, crashes at any step, and three clients. The naive one doubles 2,346 of 20,000 orders. The safe one doubles none.
+faults, crashes at any step, and three clients. The naive one buys too much in 2,346 of 20,000 orders. The safe one never does.
 
 **What I learned.** Error handling cannot be tested by waiting for errors. You have to cause them.
 
