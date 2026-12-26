@@ -47,7 +47,8 @@ There is **no profit claim here**: no live account, no return figures, and nothi
 
 ## About
 
-Work period of the tick and exchange studies: November and December 2026. I set the goals, the limits and the final decisions;
+I started collecting and testing trading strategies in April 2025. The tick and exchange studies recorded here were done in November and
+December 2026. I set the goals, the limits and the final decisions;
 much of the code and analysis was produced with AI assistance (Claude), which is one more reason for the second implementations and controls.
 
 Mehran Hashemi · [LinkedIn](https://www.linkedin.com/in/mehran-hashemi-algo) · Text and code under the MIT licence. Not financial advice.
