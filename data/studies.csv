@@ -1,0 +1,73 @@
+no,group,study,scale,result,decision,evidence,note
+1,Large searches before the tick work,Discovery search for a trading engine,"14,000+ versions",Only 3 profitable in both halves of the data,mostly rejected,project log,
+2,Large searches before the tick work,Overfitting check of an early eight-part system,"about 312,000 experiments, 3.4 million runs",Estimated probability of overfitting 0.165,report,project log,
+3,Large searches before the tick work,Largest search for a single entry idea,"24.1 million runs, 6.7 million unique",One version kept; it became the weakest part of the system,"kept, weak",project log,
+4,Large searches before the tick work,An indicator as an extra entry filter,"about 4,200 runs",None better than no filter; the best past setting collapsed on later data,rejected,project log,
+5,Large searches before the tick work,A complete three-part system,"2,820 seven-year runs",14% profitable in both periods; the apparent edge came from a statistical bug,rejected,project log,
+6,Large searches before the tick work,A complete momentum-style system,"1,633 runs","Good for two years, weak over seven",rejected,project log,
+7,Large searches before the tick work,A new part that looked better alone,full-system backtests,"Better alone, but the whole system lost more from its peak",rejected,project log,
+8,Large searches before the tick work,Three 'improvements' after one bad Friday,seven-year backtests,All three made the seven years worse,rejected,project log,
+9,Large searches before the tick work,A cap on total open risk,3 levels,Cost 15% to 47% of the profit and did not reduce the largest loss,rejected,project log,12-risk-rules
+10,Structured gold research,Structure study with 13 methods,"15,660 hypotheses","11,280 rejected, 4,380 undecided, 0 accepted",none accepted,result file,03-how-many-trades
+11,Structured gold research,Event sequences,"1,506 tests",Nothing left after correction for the number of tests,rejected,result file,
+12,Structured gold research,Other markets as predictors of gold,,No added information,rejected,result file,
+13,Structured gold research,Exit design,104 tests,No exit accepted,none accepted,result file,
+14,Structured gold research,Weights for a set of saved methods,"78,125 combinations","Report only, no decision",report,result file,
+15,Structured gold research,"Level study with a plan fixed in advance, second design",,"Report only, no decision",report,result file,
+16,Structured gold research,Published discretionary entry models,,"Report only, no decision",report,result file,
+17,Structured gold research,Level scan with many methods,,"Report only, no decision",report,result file,
+18,Structured gold research,Removing entry conditions one at a time,,"Report only, no decision",report,result file,
+19,Structured gold research,Independent validation of two frozen candidates,2 candidates,Too little data to decide,not enough data,result file,
+20,Structured gold research,Review of a five-year tester run,,"Report only, no decision",report,result file,
+21,Structured gold research,Direction methods on ticks,,No method accepted,none accepted,result file,
+22,Structured gold research,Tick methods combined with entries,15 combinations,Failed or undecided,none accepted,result file,
+23,Structured gold research,Seven-year validation of two tick methods,2 methods,Both failed,rejected,result file,
+24,Structured gold research,What data does the broker really send?,,Quotes only: no traded volume and no trade side,completed,result file,04-order-book
+25,Structured gold research,Risk and volume study,,Completed,completed,result file,
+26,Data and engineering,How the broker builds its quotes,"37.5 million ticks, 68 days",At most about 13 quotes a second,completed,result file,04-order-book
+27,Data and engineering,Which speeds can be traded at all?,8 holding times,Below 30 seconds the spread is a quarter or more of the move,completed,result file,05-cost-and-speed
+28,Data and engineering,Lead and lag between markets,,Exploratory only,report,result file,
+29,Data and engineering,Return to short-term price gaps,,No edge,rejected,result file,
+30,Data and engineering,24 hours of live ticks against stored ticks,"503,667 ticks",All live ticks found in the history,completed,result file,
+31,Data and engineering,Forensic check of a corruption alarm,"6,682 differences","False alarm: almost all were one status flag, not prices",completed,result file,
+32,Data and engineering,Price jumps against official news times,251 jumps,"77 matched to rate decisions, jobs and inflation releases",completed,project log,
+33,Data and engineering,Integrity of the development data,48 days,Spread is capped at 90 points by the feed,completed,result file,04-order-book
+34,Data and engineering,Can the broker order book be used?,"13,280 snapshots",No: volumes are a fixed ladder,rejected,result file,04-order-book
+35,Data and engineering,Live recorder against server history,"26,123 ticks in one hour","26,121 recorded, 2 lost at reconnects: a defect found",defect found,result file,../MISTAKES
+36,Data and engineering,C++ engine against MetaTrader 5,340 deals,340 of 340 paired,completed,result file,09-cpp-engine
+37,Data and engineering,Search for better portfolio weights,"250,000 combinations","Best past weights 7.26, equal weights 7.17",none accepted,result file,12-risk-rules
+38,MicroLab: microstructure of gold,X1 · Pressure from one-sided quotes,48 tick days,No use after costs,rejected,result file,
+39,MicroLab: microstructure of gold,X2 · Quote-flow features,3.9 million seconds,"Real beyond momentum, worth about $0.01, spread $0.12",rejected,result file,05-cost-and-speed
+40,MicroLab: microstructure of gold,X3b · Gold against silver,48 tick days,No edge,rejected,result file,
+41,MicroLab: microstructure of gold,X4 · Forecast of the next range,48 tick days,"Out-of-sample R² 0.43 at 5 minutes, both halves",**accepted** (size only),result file,06-size-not-direction
+42,MicroLab: microstructure of gold,X5 · Behaviour of price gaps,48 tick days,No effect; my first control group was wrong,rejected,result file,../MISTAKES
+43,MicroLab: microstructure of gold,X6 · Short-term settings,768 settings,None after correction; 2 taken to validation,exploratory,result file,
+44,MicroLab: microstructure of gold,C1/C2 · Validation of the two,2018–2025,Gross edge smaller than the commission,rejected,result file,
+45,MicroLab: microstructure of gold,X7 · Second settings search,"3,840 settings",Five winners disappeared after two look-ahead fixes,rejected,result file,02-look-ahead
+46,MicroLab: microstructure of gold,X8 · Re-examination of X1–X7 and daily ideas,8 hypotheses,0 of 8; seven earlier statements corrected,rejected,result file,../MISTAKES
+47,MicroLab: microstructure of gold,X9 · Direction when the market is wild,"4,833 entries",No usable direction,rejected,result file,06-size-not-direction
+48,MicroLab: microstructure of gold,X10 · Quotes before large moves,"1,170 tests","111 pass, but worth less than the cost",not useful after costs,result file,05-cost-and-speed
+49,MicroLab: microstructure of gold,X11 · What comes before strong moves,"90,914 bursts, 234 features",Quote activity helps to forecast size; direction 47–51%,"size **accepted**, direction rejected",result file,06-size-not-direction
+50,MicroLab: microstructure of gold,X12 · Levels from quote behaviour,"7.8 million touches, 2,600 tests",59.8% against 59.5% at random prices,not useful,result file,07-price-levels
+51,MicroLab: microstructure of gold,"X13 · Sequences, regimes, limit orders","110 + 389 tests, 144 combinations",0 pass,rejected,result file,
+52,MicroLab: microstructure of gold,X14 · Position size from the forecast,18 rules,0 pass in both periods,rejected,result file,12-risk-rules
+53,MicroLab: microstructure of gold,X15 · Protecting open profit,14 rules,0 pass in both periods,rejected,result file,12-risk-rules
+54,MicroLab: microstructure of gold,X16 · Exchange order flow and direction,"99.1 million trades, 105 tests",0 confirmed,rejected,result file,08-order-flow
+55,MicroLab: microstructure of gold,X17 · Complete strategies from order flow,"10,080 generated, 8,208 evaluated","14 pass two stages, luck gives 6.8 (up to 11)","0 accepted, 1 candidate",result file,08-order-flow
+56,MicroLab: microstructure of gold,"X19 · Traps, patience and flow exits",160 settings,0 pass; two ideas had too few trades,0 accepted,result file,
+57,MicroLab: microstructure of gold,X20 · Value areas,20 settings,"16 rejected, 4 undecided",0 accepted,result file,
+58,MicroLab: microstructure of gold,X21 · Volume at price,"12,593 touches","Bounce rate 50.6% to 53.9%, not significant",rejected,result file,07-price-levels
+59,MicroLab: microstructure of gold,X22 · Order flow at a level,"32,148 touches",A good first look at 379 cases disappeared,rejected,result file,
+60,MicroLab: microstructure of gold,X23 · Imbalance levels,"4,459 returns",49.4% against 49.9% at moved levels,rejected,result file,
+61,MicroLab: microstructure of gold,X24 · A combined condition,95 trades,"Positive, but far too few trades","not enough data, 1 candidate",result file,03-how-many-trades
+62,MicroLab: microstructure of gold,X25 · Better settings for the two candidates,"487,296 settings",Random levels did as well in 48% and 45% of the runs,tuned versions rejected,result file,01-rejecting-the-best
+63,Checks of my own trading system,Demo entries against the backtest,98 entries,"98 found, 82 in the same second",pass,result file,10-demo-against-backtest
+64,Checks of my own trading system,Lost broker replies in a seven-year simulated run,"1,287 replies","All recovered, 0 duplicate orders",pass,result file,11-lost-replies
+65,Checks of my own trading system,Old release against new release,"16,985 deal records",Byte for byte identical,pass,result file,11-lost-replies
+66,Checks of my own trading system,Automated checks,160 checks,160 pass,pass,result file,11-lost-replies
+67,Checks of my own trading system,C++ engine over seven years,2 settings,99.7% and 97.9% of entries found; gaps on the way up to 12%,pass with limits,result file,09-cpp-engine
+68,Checks of my own trading system,Earlier C++ engine on a third-party archive,"405 million ticks, 247 trades",247 of 247 trades matched,pass,project log,09-cpp-engine
+69,Checks of my own trading system,Does the end date of a test change the past?,351 trades,351 identical,pass,project log,
+70,Checks of my own trading system,Order requests on the demo,23 requests,"22 filled, 1 refused; slowest answer 6.6 s",pass,result file,10-demo-against-backtest
+71,Checks of my own trading system,Does the start date matter?,"464 rolling starts, 84 single months","Yes, a lot; one good period proves little",report,result file,
+72,Checks of my own trading system,Exit settings on nine sets of trades,"128,460 settings","Shows the size of the search, not an edge",report,result file,
