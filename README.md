@@ -47,8 +47,8 @@ There is **no profit claim here**: no live account, no return figures, and nothi
 
 ## About
 
-I have worked on trading strategies for about five years. Over the last three I built and tested many rule-based methods of my own,
-and in April 2025 I began to select the strongest ones for a single system. That early work was not documented, so it is not counted here.
+I have worked on trading strategies since 2017. From 2021 I also built and tested rule-based methods of my own, and in April 2025
+I began to select the strongest ones for a single system. That early work was not documented, so it is not counted here.
 The 72 studies and checks on this page come from my written records of October to December 2026.
 
 Mehran Hashemi · [LinkedIn](https://www.linkedin.com/in/mehran-hashemi-algo) · Text and code under the MIT licence. Not financial advice.
