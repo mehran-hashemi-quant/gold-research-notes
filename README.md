@@ -47,8 +47,11 @@ There is **no profit claim here**: no live account, no return figures, and nothi
 
 ## About
 
-I started collecting and testing trading strategies in April 2025. The tick and exchange studies recorded here were done in November and
-December 2026. I set the goals, the limits and the final decisions;
-much of the code and analysis was produced with AI assistance (Claude), which is one more reason for the second implementations and controls.
+I have worked on trading strategies for about five years. Over the last three I built and tested many rule-based methods of my own,
+and in April 2025 I began to select the strongest ones for a single system. That early work was not documented, so it is not counted here.
+The 72 studies and checks on this page come from my written records of October to December 2026.
+
+I set the goals, the limits and the final decisions. Much of the code and analysis was produced with AI assistance (Claude),
+which is one more reason for the second implementations and controls.
 
 Mehran Hashemi · [LinkedIn](https://www.linkedin.com/in/mehran-hashemi-algo) · Text and code under the MIT licence. Not financial advice.
