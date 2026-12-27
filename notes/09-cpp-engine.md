@@ -3,7 +3,7 @@
 **Problem.** One seven-year test in MetaTrader 5 takes long, and I needed hundreds. A faster simulator is only worth having if it
 gives the same trades.
 
-**What I did.** I wrote the tester's rules again in C++, ran the same trading program on the same broker ticks in both, and paired
+**What I did.** The tester's rules were rebuilt in C++. I ran the same trading program on the same broker ticks in both and paired
 every deal: same direction, at most 60 seconds apart.
 
 | Ten weeks on real broker ticks (27.8 million) | Result |

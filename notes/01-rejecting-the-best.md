@@ -24,7 +24,7 @@ first period. One period later the same settings had 0.0.
 *Each grey point is one setting; a few extreme losers lie outside the frame. 14 settings passed both stages.
 Shifted data, where nothing real is left, passed 6.8 on average and 11 at most. None was accepted.*
 
-**What I learned.** "Best of many" is a statement about the size of the search. That is why I wrote
+**What I learned.** "Best of many" is a statement about the size of the search. That is the reason for
 [backtest-luck-test](https://github.com/mehran-hashemi-quant/backtest-luck-test).
 
 **Limits.** Ten months of one market. Other rules, or more data, could give another answer.

@@ -51,7 +51,4 @@ I have worked on trading strategies for about five years. Over the last three I 
 and in April 2025 I began to select the strongest ones for a single system. That early work was not documented, so it is not counted here.
 The 72 studies and checks on this page come from my written records of October to December 2026.
 
-I set the goals, the limits and the final decisions. Much of the code and analysis was produced with AI assistance (Claude),
-which is one more reason for the second implementations and controls.
-
 Mehran Hashemi · [LinkedIn](https://www.linkedin.com/in/mehran-hashemi-algo) · Text and code under the MIT licence. Not financial advice.
