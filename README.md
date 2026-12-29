@@ -1,3 +1,5 @@
+![What I tested and rejected. 72 studies and checks on gold](cover.jpg)
+
 # Gold research notes
 
 [![tests](https://github.com/mehran-hashemi-quant/gold-research-notes/actions/workflows/tests.yml/badge.svg)](https://github.com/mehran-hashemi-quant/gold-research-notes/actions/workflows/tests.yml)
